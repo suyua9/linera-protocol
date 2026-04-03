@@ -266,6 +266,6 @@ New files should be copyrighted by "Zefchain Labs, Inc" (the legal entity behind
 - The test plan is reproducible and provides sufficient coverage.
 - The release plan is adequate.
 - The commits correspond to distinct logical changes.
-- The code follows the [coding guidelines](https://github.com/linera-io/linera-protocol/blob/main/CONTRIBUTING.md).
+- The code follows the [API coding guidelines](#api-coding-guidelines) and the [additional code style guidelines](#additional-code-style-guidelines).
 - The proposed changes look correct.
 - The CI is passing.
